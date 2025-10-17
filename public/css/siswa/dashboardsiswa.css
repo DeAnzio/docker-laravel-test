@@ -26,14 +26,28 @@ body{
     margin-bottom: 20px;
     align-self: center;
 }
-.navbar{
+/*.navbar{
     background-color: #AEEEEE;
     border: 3px solid #000000;
     border-radius: 20px;
     display: flex;
     align-self: center;
     margin-top: auto;
+}*/
+.navbar {
+    background-color: #AEEEEE;
+    border: 3px solid #000000;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    max-width: 300px;
+    margin-top: auto;
+    padding: 8px;
 }
+
 .logo{
     width:32px; 
     height:32px;
